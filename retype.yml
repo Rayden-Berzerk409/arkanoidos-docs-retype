@@ -1,0 +1,31 @@
+input: .
+output: .retype
+
+url: docs.arkanoidos.com # Use your website address here
+
+favicon: /assets/arkanoid-favicon.png
+
+start:
+  # Uncomment the next line to try Retype Pro features
+  # pro: true
+
+branding:
+  logo: /assets/webclip-arkanoid.png
+  title: ArkanoidOS
+  label: Knowledge Base
+
+links:
+- text: Blog
+  link: https://blog.arkanoidos.com
+  icon: book-24
+
+- text: Downloads
+  link: https://downloads.arkanoidos.com
+  icon: download-24
+
+- text: Insider Program
+  link: https://insider.arkanoidos.com
+  icon: code-of-conduct-24
+
+footer:
+  copyright: "&copy; Copyright {{ '2022-2025' }}, HELIOS Tech Labs. All rights reserved."

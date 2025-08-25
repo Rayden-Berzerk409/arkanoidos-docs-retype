@@ -1,0 +1,204 @@
+{
+  "version": "3.11.0",
+  "created": "2025-08-25T20:45:38Z",
+  "files": [
+    {
+      "path": ".nojekyll"
+    },
+    {
+      "path": "404.html"
+    },
+    {
+      "path": "acerca-del-playbook\\index.html"
+    },
+    {
+      "path": "assets\\1-vujgyrmhxrmgszy52bv_e296239a-581f-485b-8ccf-073c0a955188.webp"
+    },
+    {
+      "path": "assets\\6awaovywvui1d9sot137w_image.webp"
+    },
+    {
+      "path": "assets\\8dwe_b51xeg9ghfgff2zx_image.webp"
+    },
+    {
+      "path": "assets\\arkanoid-favicon.png"
+    },
+    {
+      "path": "assets\\captura-de-pantalla-2025-08-22-221049.png"
+    },
+    {
+      "path": "assets\\captura-de-pantalla-2025-08-22-231559.png"
+    },
+    {
+      "path": "assets\\captura-de-pantalla-2025-08-22-231838.png"
+    },
+    {
+      "path": "assets\\cqiew_xsw9935stipjvs6_image.webp"
+    },
+    {
+      "path": "assets\\fozi8xgwl1erkgug-ikqk_image.webp"
+    },
+    {
+      "path": "assets\\hlhtptl6ixpkqiiybcua8_image.webp"
+    },
+    {
+      "path": "assets\\nwdbe0wxt3jxkcydysvej_image.webp"
+    },
+    {
+      "path": "assets\\ormexbmr-hnbmd4pymltm_image.webp"
+    },
+    {
+      "path": "assets\\sjwfdzhqfcjhfi3panwgd_image.webp"
+    },
+    {
+      "path": "assets\\u6abaq3f22djwp6ediggt_image.webp"
+    },
+    {
+      "path": "assets\\ujsdnaicjm-v_r2cypbza_image.webp"
+    },
+    {
+      "path": "assets\\uks4jlbygpbvxfqbxiukq_image.webp"
+    },
+    {
+      "path": "assets\\webclip-arkanoid.png"
+    },
+    {
+      "path": "assets\\yraveg8csupa-3yrdx-ey_image.webp"
+    },
+    {
+      "path": "assets\\снимок-экрана-2022-10-31-021709.png"
+    },
+    {
+      "path": "CNAME"
+    },
+    {
+      "path": "comprobando-la-integridad-de-tu-iso\\index.html"
+    },
+    {
+      "path": "configurando-arkanoidos\\index.html"
+    },
+    {
+      "path": "conoce-al-arkano-bot\\index.html"
+    },
+    {
+      "path": "ediciones-de-arkanoidos\\index.html"
+    },
+    {
+      "path": "el-menú-extendido\\index.html"
+    },
+    {
+      "path": "index.html"
+    },
+    {
+      "path": "instalando-arkanoidos\\index.html"
+    },
+    {
+      "path": "instalando-arkanoidos\\instalando-arkanoidos-instalación-por-cmd\\index.html"
+    },
+    {
+      "path": "instalando-arkanoidos\\instalando-arkanoidos-instalación-por-easybcd\\index.html"
+    },
+    {
+      "path": "instalando-arkanoidos\\instalando-arkanoidos-instalación-por-usb\\index.html"
+    },
+    {
+      "path": "la-página-web-oficial\\index.html"
+    },
+    {
+      "path": "preguntas-frecuentes\\index.html"
+    },
+    {
+      "path": "presentando-el-programa-insider\\aprópiate-del-tcip-pi\\index.html"
+    },
+    {
+      "path": "presentando-el-programa-insider\\familiarízate-con-el-proceso-de-inscripción\\index.html"
+    },
+    {
+      "path": "presentando-el-programa-insider\\index.html"
+    },
+    {
+      "path": "presentando-el-programa-insider\\los-niveles-y-roles-en-el-programa\\index.html"
+    },
+    {
+      "path": "resources\\css\\retype.css"
+    },
+    {
+      "path": "resources\\fonts\\Inter-italic-latin-var.woff2"
+    },
+    {
+      "path": "resources\\fonts\\Inter-roman-latin-var.woff2"
+    },
+    {
+      "path": "resources\\js\\config.js"
+    },
+    {
+      "path": "resources\\js\\lunr.js"
+    },
+    {
+      "path": "resources\\js\\retype.js"
+    },
+    {
+      "path": "resources\\js\\search.json"
+    },
+    {
+      "path": "resources\\lunr.js.LICENSE.txt"
+    },
+    {
+      "path": "resources\\mermaid.js.LICENSE.txt"
+    },
+    {
+      "path": "resources\\prism.js.LICENSE.txt"
+    },
+    {
+      "path": "resources\\retype.js.LICENSE.txt"
+    },
+    {
+      "path": "resources\\retype.LICENSE.txt"
+    },
+    {
+      "path": "robots.txt"
+    },
+    {
+      "path": "sección-para-modificadores\\capítulo-1-el-windows-base\\index.html"
+    },
+    {
+      "path": "sección-para-modificadores\\capítulo-2-construyendo-tu-estudio-de-modificación\\index.html"
+    },
+    {
+      "path": "sección-para-modificadores\\capítulo-3-comprendiendo-la-anatomía-de-una-iso-de-windows\\index.html"
+    },
+    {
+      "path": "sección-para-modificadores\\capítulo-4-primeros-pasos-en-la-modificación-parte-1\\index.html"
+    },
+    {
+      "path": "sección-para-modificadores\\capítulo-4-primeros-pasos-en-la-modificación-parte-2\\index.html"
+    },
+    {
+      "path": "sección-para-modificadores\\capítulo-5-optimización-del-entorno\\capítulo-5-1-sophia-script\\index.html"
+    },
+    {
+      "path": "sección-para-modificadores\\capítulo-5-optimización-del-entorno\\capítulo-5-2-win-11-debloat-raphire\\index.html"
+    },
+    {
+      "path": "sección-para-modificadores\\capítulo-5-optimización-del-entorno\\capítulo-5-3-win-debloat-tools-ledragox\\index.html"
+    },
+    {
+      "path": "sección-para-modificadores\\capítulo-5-optimización-del-entorno\\capítulo-5-4-winhance-memstechtips\\index.html"
+    },
+    {
+      "path": "sección-para-modificadores\\capítulo-5-optimización-del-entorno\\capítulo-5-5-windows-11-debloat-teeotsa\\index.html"
+    },
+    {
+      "path": "sección-para-modificadores\\capítulo-5-optimización-del-entorno\\index.html"
+    },
+    {
+      "path": "sección-para-modificadores\\index.html"
+    },
+    {
+      "path": "sitemap.xml.gz"
+    },
+    {
+      "path": "sobre-arkanoidos\\index.html"
+    }
+  ]
+}
